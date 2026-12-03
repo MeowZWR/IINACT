@@ -47,9 +47,9 @@
       },
       "Unscrambler.XIV.CN": {
         "type": "Direct",
-        "requested": "[7.56.1, )",
-        "resolved": "7.56.1",
-        "contentHash": "yOOo9ruhLaI1sUjhYNWFUQXfZasQnVIW1IgISxznpJDFJHrbHCQfQUuLOjuHaEb8rImRuA5nDKnUvzPQZaybDw=="
+        "requested": "[7.57.0, )",
+        "resolved": "7.57.0",
+        "contentHash": "JumyqaECEqNa7lHAWImy8odosSiNsWELpg4w7WyGcyUMVE1K8n7wusKyqv5P7W7xowzZcR1yPmV2HyvA5c3W4A=="
       },
       "Microsoft.Extensions.ObjectPool": {
         "type": "Transitive",
