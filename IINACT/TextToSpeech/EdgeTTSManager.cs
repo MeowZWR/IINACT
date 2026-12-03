@@ -107,7 +107,7 @@ public class EdgeTTSManager
                .Select(voiceInfo => new Voice
                (
                    voiceInfo.ShortName,
-                   $"{voiceInfo.FriendlyName} ({voiceInfo.LocaleInfo.DisplayName} - {voiceInfo.GenderName})"
+                   $"{voiceInfo.FriendlyName} ({voiceInfo.LocaleInfo.DisplayName} - {voiceInfo.Gender})"
                ))
                .OrderBy(v => v.DisplayName)
                .ToArray();
@@ -139,7 +139,7 @@ public class EdgeTTSManager
                 };
             }
 
-            return voiceInfo.GenderName;
+            return voiceInfo.Gender;
         }
 
         return _engine.Voices
